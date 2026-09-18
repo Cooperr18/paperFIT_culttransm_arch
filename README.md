@@ -1,5 +1,5 @@
 
-# Beyond the Signals of Selection: A simulation-based analysis of the Frequency Increase Test applied to archaeological data
+# Beyond Signals of Selection: A simulation-based analysis of the Frequency Increase Test applied to archaeological data
 
 ## Outline
 
